@@ -13,7 +13,7 @@ your terminal: python3 analysis.py. This program will clean the dataset, do the 
 
 Install these packages: pip install pandas matplotlib seaborn
 
-
+## Overview:
 
 This project includes my analysis of 5000 business loan applications. Here, I cleaned the dataset, answered 3 business related questions,
 and investigated business trends. 
