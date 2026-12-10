@@ -20,6 +20,11 @@ and investigated business trends.
 
 
 
+## AI Disclosure:
+
+I used ChatGPT to help me develop my business questions, set up my repository and files, and analyze the data.
+
+
 
 
 
